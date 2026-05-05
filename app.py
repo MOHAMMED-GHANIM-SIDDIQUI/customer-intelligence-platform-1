@@ -639,7 +639,7 @@ st.set_page_config(
 def load_pipeline_data() -> PipelineResult:
     """Run and cache the synthetic data, segmentation, churn, and spend models."""
 
-    return run_pipeline(ProjectConfig())
+    return run_pipeline(ProjectConfig(n_customers=1_500, n_transactions=12_000))
 
 
 def format_currency(value: float) -> str:

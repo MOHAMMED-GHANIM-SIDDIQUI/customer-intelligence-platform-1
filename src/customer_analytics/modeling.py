@@ -66,7 +66,7 @@ def train_churn_models(customer_data: pd.DataFrame, config: ProjectConfig) -> Ch
 
     gradient_boosting_model = HistGradientBoostingClassifier(
         learning_rate=0.04,
-        max_iter=250,
+        max_iter=80,
         max_leaf_nodes=31,
         l2_regularization=0.05,
         random_state=config.random_state,
@@ -116,7 +116,7 @@ def train_spend_models(customer_data: pd.DataFrame, config: ProjectConfig) -> Sp
 
     champion_model = HistGradientBoostingRegressor(
         learning_rate=0.04,
-        max_iter=250,
+        max_iter=80,
         max_leaf_nodes=31,
         l2_regularization=0.05,
         random_state=config.random_state,
