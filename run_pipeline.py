@@ -1,6 +1,13 @@
 """Run the refactored customer analytics pipeline."""
 
+import sys
+from pathlib import Path
 from pprint import pprint
+
+ROOT_DIR = Path(__file__).resolve().parent
+SRC_DIR = ROOT_DIR / "src"
+if str(SRC_DIR) not in sys.path:
+    sys.path.insert(0, str(SRC_DIR))
 
 from customer_analytics.config import ProjectConfig
 from customer_analytics.pipeline import run_pipeline

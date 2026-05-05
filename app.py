@@ -713,7 +713,7 @@ def render_decision_kpi_grid(cards: list[dict[str, str]]) -> None:
     """
 
     columns = st.columns(len(cards))
-    for column, card in zip(columns, cards, strict=True):
+    for column, card in zip(columns, cards):
         tone = card.get("tone", "neutral")
         delta_color = "inverse" if tone == "risk" else "normal"
         if tone == "neutral":
@@ -730,7 +730,7 @@ def render_insight_grid(insights: list[dict[str, str]]) -> None:
     """Render insight cards with native Streamlit containers."""
 
     columns = st.columns(min(len(insights), 3))
-    for column, item in zip(columns, insights, strict=False):
+    for column, item in zip(columns, insights):
         with column.container(border=True):
             st.caption(str(item["label"]).upper())
             st.markdown(f"**{item['value']}**")
@@ -741,7 +741,7 @@ def render_top_insights_panel(insights: list[dict[str, str]]) -> None:
     """Render top insights with native Streamlit containers."""
 
     columns = st.columns(min(len(insights), 3))
-    for column, item in zip(columns, insights, strict=False):
+    for column, item in zip(columns, insights):
         with column.container(border=True):
             st.caption(str(item["label"]).upper())
             st.markdown(f"**{item['value']}**")

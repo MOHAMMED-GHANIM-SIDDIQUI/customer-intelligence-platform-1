@@ -104,7 +104,7 @@ customer-intelligence-platform/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/MOHAMMED-GHANIM-SIDDIQUI/customer-intelligence-platform.git
+git clone https://github.com/ch4ru/customer-intelligence-platform.git
 cd customer-intelligence-platform
 ```
 
@@ -165,7 +165,7 @@ Use these deployment settings:
 
 | Setting | Value |
 | --- | --- |
-| Repository | `MOHAMMED-GHANIM-SIDDIQUI/customer-intelligence-platform` |
+| Repository | `ch4ru/customer-intelligence-platform` |
 | Branch | `master` |
 | Main file path | `app.py` |
 | Dependency file | `requirements.txt` |
@@ -223,7 +223,7 @@ For stronger production accuracy, future versions can add:
 
 ## Author
 
-Built by Mohammed Ghanim Siddiqui.
+Built by Charu Pathak.
 
 ## Acknowledgement
 
